@@ -30,7 +30,7 @@ Follow these steps to set up the Social Media Platform on your local machine:
 1. **Clone the repository**:
 
    ```bash
-   git clone 
+   git clone  https://github.com/vishnu915/Python-intern-Month1.git
    ```
 
 2. **Install dependencies**:
